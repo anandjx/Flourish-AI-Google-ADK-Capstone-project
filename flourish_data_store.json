@@ -1,0 +1,288 @@
+{
+  "Nova5": {
+    "profile": {
+      "student_id": "Nova5",
+      "progress": {},
+      "learning_path": [],
+      "badges": []
+    },
+    "history": [
+      {
+        "timestamp": "2025-11-30T01:28:17.009420",
+        "event": "Profile Update",
+        "details": "Profile saved by Orchestrator with data: ['student_id', 'progress', 'learning_path', 'badges']"
+      }
+    ]
+  },
+  "generated_id": {
+    "profile": {
+      "student_id": "generated_id",
+      "name": "",
+      "age": null,
+      "diagnoses": [],
+      "preferred_modalities": [],
+      "attention_span_minutes": null,
+      "learning_goal": "",
+      "consent_store_images": false,
+      "profile_inferred": true,
+      "notes": "User skipped profile intake."
+    },
+    "history": [
+      {
+        "timestamp": "2025-11-30T15:05:23.716277",
+        "event": "Profile Update",
+        "details": "Profile saved by Orchestrator with data: ['student_id', 'name', 'age', 'diagnoses', 'preferred_modalities', 'attention_span_minutes', 'learning_goal', 'consent_store_images', 'profile_inferred', 'notes']"
+      }
+    ]
+  },
+  "auto": {
+    "profile": {
+      "student_id": "auto",
+      "name": "",
+      "age": null,
+      "diagnoses": [],
+      "preferred_modalities": [],
+      "attention_span_minutes": null,
+      "learning_goal": "",
+      "consent_store_images": false,
+      "profile_inferred": true,
+      "notes": "User skipped profile creation."
+    },
+    "history": [
+      {
+        "timestamp": "2025-11-30T15:33:49.016415",
+        "event": "Profile Update",
+        "details": "Profile saved by Orchestrator with data: ['student_id', 'name', 'age', 'diagnoses', 'preferred_modalities', 'attention_span_minutes', 'learning_goal', 'consent_store_images', 'profile_inferred', 'notes']"
+      }
+    ]
+  },
+  "user_1234": {
+    "profile": {
+      "student_id": "auto_gen_id",
+      "grade": "General",
+      "needs": "Dyslexia",
+      "topic_interest": "Unknown",
+      "status": "complete"
+    },
+    "history": [
+      {
+        "timestamp": "2025-11-30T23:21:30.835622",
+        "event": "Profile Update",
+        "details": "Profile saved by Orchestrator with data: ['student_id', 'grade', 'needs', 'topic_interest', 'status']"
+      }
+    ]
+  },
+  "auto_gen": {
+    "profile": {
+      "student_id": "auto_gen",
+      "grade": "General",
+      "needs": "Dyslexia",
+      "interests": "General",
+      "status": "complete"
+    },
+    "history": [
+      {
+        "timestamp": "2025-12-01T00:43:09.960214",
+        "event": "Profile Update",
+        "details": "Profile saved by Orchestrator with data: ['student_id', 'grade', 'needs', 'interests', 'status']"
+      },
+      {
+        "timestamp": "2025-12-01T00:43:14.896326",
+        "event": "Profile Update",
+        "details": "Profile saved by Orchestrator with data: ['student_id', 'grade', 'needs', 'interests', 'status']"
+      },
+      {
+        "timestamp": "2025-12-01T01:10:14.974910",
+        "event": "Profile Update",
+        "details": "Profile saved by Orchestrator with data: ['student_id', 'grade', 'needs', 'interests', 'status']"
+      },
+      {
+        "timestamp": "2025-12-01T02:21:30.135206",
+        "event": "Profile Update",
+        "details": "Profile saved by Orchestrator with data: ['student_id', 'grade', 'needs', 'interests', 'status']"
+      }
+    ]
+  },
+  "default_user": {
+    "profile": {
+      "learning_needs": "dyslexia",
+      "interests": "quantum entanglement"
+    },
+    "history": [
+      {
+        "timestamp": "2025-12-01T02:21:25.678886",
+        "event": "Profile Update",
+        "details": "Profile saved by Orchestrator with data: ['learning_needs']"
+      },
+      {
+        "timestamp": "2025-12-01T02:21:46.904215",
+        "event": "Profile Update",
+        "details": "Profile saved by Orchestrator with data: ['interests']"
+      },
+      {
+        "timestamp": "2025-12-01T02:25:19.830191",
+        "event": "Profile Update",
+        "details": "Profile saved by Orchestrator with data: ['interests']"
+      },
+      {
+        "timestamp": "2025-12-01T02:28:28.037242",
+        "event": "Profile Update",
+        "details": "Profile saved by Orchestrator with data: ['interests', 'learning_needs']"
+      }
+    ],
+    "metrics": {
+      "total_tokens_used": 107623
+    }
+  },
+  "default_student": {
+    "profile": {
+      "learning_needs": "Autism/ASD",
+      "interests": "quantum entanglement",
+      "educational_level": "PhD student"
+    },
+    "history": [
+      {
+        "timestamp": "2025-12-01T03:34:52.017769",
+        "event": "Profile Update",
+        "details": "Profile saved by Orchestrator with data: ['learning_needs']"
+      },
+      {
+        "timestamp": "2025-12-01T03:35:44.957206",
+        "event": "Profile Update",
+        "details": "Profile saved by Orchestrator with data: ['interests']"
+      },
+      {
+        "timestamp": "2025-12-01T03:38:25.436143",
+        "event": "Profile Update",
+        "details": "Profile saved by Orchestrator with data: ['educational_level', 'interests']"
+      }
+    ]
+  },
+  "WVHSY": {
+    "profile": {
+      "learning_needs": "ADHD, Ph.D. student",
+      "interests": [
+        "Machine Learning and neural networks",
+        "Quantum Entanglement"
+      ]
+    },
+    "history": [
+      {
+        "timestamp": "20:31",
+        "event": "Update",
+        "data_keys": [
+          "learning_needs"
+        ]
+      },
+      {
+        "timestamp": "20:32",
+        "event": "Update",
+        "data_keys": [
+          "interests"
+        ]
+      },
+      {
+        "timestamp": "20:41",
+        "event": "Update",
+        "data_keys": [
+          "learning_needs",
+          "interests"
+        ]
+      }
+    ],
+    "metrics": {}
+  },
+  "E37S2": {
+    "profile": {
+      "learning_needs": "Dyslexia",
+      "interests": [
+        "maths",
+        "simple interest",
+        "compound interest"
+      ]
+    },
+    "history": [
+      {
+        "timestamp": "20:45",
+        "event": "Update",
+        "data_keys": [
+          "learning_needs"
+        ]
+      },
+      {
+        "timestamp": "20:46",
+        "event": "Update",
+        "data_keys": [
+          "learning_needs",
+          "interests"
+        ]
+      },
+      {
+        "timestamp": "20:47",
+        "event": "Update",
+        "data_keys": [
+          "learning_needs",
+          "interests"
+        ]
+      }
+    ],
+    "metrics": {}
+  },
+  "7UCH5": {
+    "profile": {
+      "learning_needs": [
+        "Dyslexia"
+      ],
+      "interests": [
+        "Maths"
+      ]
+    },
+    "history": [
+      {
+        "timestamp": "23:45",
+        "event": "Update",
+        "data_keys": [
+          "learning_needs"
+        ]
+      },
+      {
+        "timestamp": "23:46",
+        "event": "Update",
+        "data_keys": [
+          "learning_needs",
+          "interests"
+        ]
+      }
+    ],
+    "metrics": {}
+  },
+  "5EDY2": {
+    "profile": {
+      "interests": [
+        "machine learning and neural network",
+        "quantum entanglement"
+      ],
+      "learning_needs": [
+        "ADHD"
+      ]
+    },
+    "history": [
+      {
+        "timestamp": "23:51",
+        "event": "Update",
+        "data_keys": [
+          "interests"
+        ]
+      },
+      {
+        "timestamp": "23:53",
+        "event": "Update",
+        "data_keys": [
+          "interests",
+          "learning_needs"
+        ]
+      }
+    ],
+    "metrics": {}
+  }
+}
